@@ -2,7 +2,7 @@
 
 import os
 
-LINE = 'The client watched it work at 10:00 and watched it fail at 10:01, when my laptop went to sleep and took the "server" with it.'
+LINE = "It worked on my machine at 9:04, in front of the whole sales team, and died at 9:05 when the demo account's session hit its one-hour limit."
 
 
 def main() -> None:
